@@ -1,0 +1,24 @@
+{
+  "queries": [
+    {
+      "query_id": "0",
+      "query": "List all the ingredients required for making palak paneer."
+    },
+    {
+      "query_id": "1",
+      "query": "If I want something milder and creamier than Tikka Masala, which should I pick?"
+    },
+    {
+      "query_id": "2",
+      "query": "I'm looking for a specific Pakistani beef stew that is slow-cooked overnight?"
+    },
+    {
+      "query_id": "3",
+      "query": "Describe the physical characteristics of a 'Tawa' and its utility."
+    },
+    {
+      "query_id": "4",
+      "query": "Identify the primary legume used as the structural base for Dosa."
+    }
+  ]
+}

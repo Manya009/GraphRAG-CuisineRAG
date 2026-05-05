@@ -1,0 +1,308 @@
+{
+  "stats": {
+    "nodes": 263,
+    "edges": 13689
+  },
+  "top_entities": [
+    {
+      "name": "rice",
+      "label": "INGREDIENT",
+      "mentions": 2067,
+      "in_chunks": 2067
+    },
+    {
+      "name": "indian",
+      "label": "REGION",
+      "mentions": 1136,
+      "in_chunks": 1136
+    },
+    {
+      "name": "chicken",
+      "label": "INGREDIENT",
+      "mentions": 1027,
+      "in_chunks": 1027
+    },
+    {
+      "name": "curry",
+      "label": "DISH",
+      "mentions": 922,
+      "in_chunks": 922
+    },
+    {
+      "name": "fish",
+      "label": "INGREDIENT",
+      "mentions": 874,
+      "in_chunks": 874
+    },
+    {
+      "name": "sugar",
+      "label": "INGREDIENT",
+      "mentions": 792,
+      "in_chunks": 792
+    },
+    {
+      "name": "flour",
+      "label": "INGREDIENT",
+      "mentions": 786,
+      "in_chunks": 786
+    },
+    {
+      "name": "oil",
+      "label": "INGREDIENT",
+      "mentions": 767,
+      "in_chunks": 767
+    },
+    {
+      "name": "india",
+      "label": "REGION",
+      "mentions": 674,
+      "in_chunks": 674
+    },
+    {
+      "name": "beef",
+      "label": "INGREDIENT",
+      "mentions": 635,
+      "in_chunks": 635
+    },
+    {
+      "name": "milk",
+      "label": "INGREDIENT",
+      "mentions": 624,
+      "in_chunks": 624
+    },
+    {
+      "name": "coconut",
+      "label": "INGREDIENT",
+      "mentions": 588,
+      "in_chunks": 588
+    },
+    {
+      "name": "garlic",
+      "label": "INGREDIENT",
+      "mentions": 572,
+      "in_chunks": 572
+    },
+    {
+      "name": "butter",
+      "label": "INGREDIENT",
+      "mentions": 497,
+      "in_chunks": 497
+    },
+    {
+      "name": "ginger",
+      "label": "INGREDIENT",
+      "mentions": 466,
+      "in_chunks": 466
+    },
+    {
+      "name": "potato",
+      "label": "INGREDIENT",
+      "mentions": 441,
+      "in_chunks": 441
+    },
+    {
+      "name": "onion",
+      "label": "INGREDIENT",
+      "mentions": 435,
+      "in_chunks": 435
+    },
+    {
+      "name": "wheat",
+      "label": "INGREDIENT",
+      "mentions": 427,
+      "in_chunks": 427
+    },
+    {
+      "name": "egg",
+      "label": "INGREDIENT",
+      "mentions": 392,
+      "in_chunks": 392
+    },
+    {
+      "name": "tomato",
+      "label": "INGREDIENT",
+      "mentions": 385,
+      "in_chunks": 385
+    },
+    {
+      "name": "cream",
+      "label": "INGREDIENT",
+      "mentions": 383,
+      "in_chunks": 383
+    },
+    {
+      "name": "chili",
+      "label": "SPICE",
+      "mentions": 380,
+      "in_chunks": 380
+    },
+    {
+      "name": "coriander",
+      "label": "SPICE",
+      "mentions": 363,
+      "in_chunks": 363
+    },
+    {
+      "name": "lemon",
+      "label": "INGREDIENT",
+      "mentions": 328,
+      "in_chunks": 328
+    },
+    {
+      "name": "yogurt",
+      "label": "INGREDIENT",
+      "mentions": 321,
+      "in_chunks": 321
+    },
+    {
+      "name": "ghee",
+      "label": "INGREDIENT",
+      "mentions": 318,
+      "in_chunks": 318
+    },
+    {
+      "name": "pepper",
+      "label": "SPICE",
+      "mentions": 311,
+      "in_chunks": 311
+    },
+    {
+      "name": "turmeric",
+      "label": "SPICE",
+      "mentions": 306,
+      "in_chunks": 306
+    },
+    {
+      "name": "cumin",
+      "label": "SPICE",
+      "mentions": 304,
+      "in_chunks": 304
+    },
+    {
+      "name": "dal",
+      "label": "DISH",
+      "mentions": 302,
+      "in_chunks": 302
+    },
+    {
+      "name": "lamb",
+      "label": "INGREDIENT",
+      "mentions": 274,
+      "in_chunks": 274
+    },
+    {
+      "name": "lentils",
+      "label": "INGREDIENT",
+      "mentions": 265,
+      "in_chunks": 265
+    },
+    {
+      "name": "coconut milk",
+      "label": "INGREDIENT",
+      "mentions": 263,
+      "in_chunks": 263
+    },
+    {
+      "name": "chutney",
+      "label": "DISH",
+      "mentions": 259,
+      "in_chunks": 259
+    },
+    {
+      "name": "cardamom",
+      "label": "SPICE",
+      "mentions": 257,
+      "in_chunks": 257
+    },
+    {
+      "name": "nuts",
+      "label": "INGREDIENT",
+      "mentions": 254,
+      "in_chunks": 254
+    },
+    {
+      "name": "cinnamon",
+      "label": "SPICE",
+      "mentions": 253,
+      "in_chunks": 253
+    },
+    {
+      "name": "roti",
+      "label": "DISH",
+      "mentions": 248,
+      "in_chunks": 248
+    },
+    {
+      "name": "chilli",
+      "label": "SPICE",
+      "mentions": 246,
+      "in_chunks": 246
+    },
+    {
+      "name": "mustard",
+      "label": "INGREDIENT",
+      "mentions": 244,
+      "in_chunks": 244
+    },
+    {
+      "name": "vegetarian",
+      "label": "CUISINE",
+      "mentions": 241,
+      "in_chunks": 241
+    },
+    {
+      "name": "mutton",
+      "label": "INGREDIENT",
+      "mentions": 234,
+      "in_chunks": 234
+    },
+    {
+      "name": "shrimp",
+      "label": "INGREDIENT",
+      "mentions": 232,
+      "in_chunks": 232
+    },
+    {
+      "name": "biryani",
+      "label": "DISH",
+      "mentions": 231,
+      "in_chunks": 231
+    },
+    {
+      "name": "tamarind",
+      "label": "INGREDIENT",
+      "mentions": 214,
+      "in_chunks": 214
+    },
+    {
+      "name": "frying",
+      "label": "TECHNIQUE",
+      "mentions": 199,
+      "in_chunks": 199
+    },
+    {
+      "name": "boiling",
+      "label": "TECHNIQUE",
+      "mentions": 194,
+      "in_chunks": 194
+    },
+    {
+      "name": "saffron",
+      "label": "INGREDIENT",
+      "mentions": 182,
+      "in_chunks": 182
+    },
+    {
+      "name": "cloves",
+      "label": "SPICE",
+      "mentions": 181,
+      "in_chunks": 181
+    },
+    {
+      "name": "lentil",
+      "label": "INGREDIENT",
+      "mentions": 176,
+      "in_chunks": 176
+    }
+  ]
+}

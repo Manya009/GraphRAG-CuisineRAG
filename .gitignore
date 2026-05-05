@@ -1,0 +1,27 @@
+# Ignore these folder
+__pycache__/
+.idea/
+.vscode/
+anaconda_projects/
+myenv/
+ragenv/
+.ipynb_checkpoints/
+.DS_Store
+input_payload_sample.json
+output_payload_sample.json
+faiss_docs_minilm_semantic.json
+faiss_docs_qwen_semantic.json
+faiss_index_minilm_semantic.bin
+faiss_index_qwen_semantic.bin
+faiss_docs_minilm_section.json
+faiss_docs_qwen_section.json
+faiss_index_minilm_section.bin
+faiss_index_qwen_section.bin
+faiss_docs_minilm_keyword.json
+faiss_docs_qwen_keyword.json
+faiss_index_minilm_keyword.bin
+faiss_index_qwen_keyword.bin
+
+#anything with .png
+*.png
+

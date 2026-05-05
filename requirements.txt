@@ -1,0 +1,14 @@
+torch
+transformers
+sentence-transformers
+faiss-cpu
+chromadb
+numpy
+langchain-core
+langchain-text-splitters
+rank-bm25
+bert-score
+scikit-learn
+tqdm
+nltk
+sacrebleu

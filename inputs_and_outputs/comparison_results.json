@@ -1,0 +1,654 @@
+{
+  "results": [
+    {
+      "query_id": "Q1",
+      "query_type": "simple",
+      "query": "What spices are used in biryani?",
+      "rag": {
+        "answer": "The main spices used in biryani are:\n\n1. Fennel seeds\n2. Ghee (clarified butter)\n3. Nutmeg\n4. Mace\n5. Pepper\n6. Cloves\n7. Cardamom\n8. Cinnamon\n9. Bay leaves\n10. Coriander\n11. Mint\n12. Ginger\n13. Onions\n14. Tomatoes\n15. Green chilies\n16. Star anise\n17. Garlic\n\nThese spices are commonly used in various regional variations of biryani, including Thalassery biryani, Keralite biryani, and Hyderabadi biryani.",
+        "contexts": [
+          {
+            "title": "Biryani",
+            "section": "Ingredients",
+            "text": "The spices and condiments used in biryani may include fennel seeds, ghee (clarified butter), nutmeg, mace, pepper, cloves, cardamom, cinnamon, bay leaves, coriander, mint, ginger, onions, tomatoes, green chilies, star anise, and garlic. The premium varieties include saffron. Some commercial recipes for biryani include aromatic essences such as mitha attar, kewra and rose water. Dried sour prunes ("
+          },
+          {
+            "title": "Varieties of biryani",
+            "section": "On the Indian subcontinent",
+            "text": "Thalassery biryani is a variation of biryani found in the Indian state of Kerala. It is one of the many dishes of the Kerala Muslim community.\nThe primary ingredients are chicken with spices and khyma rice mixed with ghee. The spices include mace, cashew nuts, sultana raisins, fennel and cumin seeds, tomatoes, onions, ginger, garlic, shallots, cloves and cinnamon, with little chili. \nIn Kerala, an"
+          },
+          {
+            "title": "Hyderabadi biryani",
+            "section": "Ingredients",
+            "text": "Base ingredients are basmati rice, meat (usually goat, but sometimes also chicken or beef), dahi, fried onion and ghee. Spices include cinnamon, cloves, cardamom (elaichi), bay leaves, nutmeg, papaya paste, caraway (shahi jeera), mace flower (javitri), star anise (biryani flower), lemon, and saffron.\nHyderabadi biryani is of two types: the kachchi (raw) biryani, and the pakki (cooked) biryani."
+          },
+          {
+            "title": "Varieties of biryani",
+            "section": "On the Indian subcontinent",
+            "text": "Today, the military hotels of Bangalore are well known for selling biryani served in dried leaf bowls called donne in Kannada. Like many other biryani varieties in South India, it uses the standard short-grain seeraga samba rice. Along with yogurt and spices, it contains a gravy, mainly composed of mint, coriander leaves and green chillies, that gives the biryani its signature green colour. To imp"
+          },
+          {
+            "title": "Varieties of biryani",
+            "section": "Summary",
+            "text": "Biryani is a mixed rice dish originating in the contact between delicate Persian pilau and spicy Indian cuisine under the Mughal emperors. It is made with rice, meat, onions, garlic, yoghurt, and spices. \nThere are many varieties of biryani, both in the Indian subcontinent and in countries around the world."
+          }
+        ]
+      },
+      "graphrag": {
+        "answer": "The main spices used in biryani are:\n\n1. Fennel seeds\n2. Ghee (clarified butter)\n3. Nutmeg\n4. Mace\n5. Pepper\n6. Cloves\n7. Cardamom\n8. Cinnamon\n9. Bay leaves\n10. Coriander\n11. Mint\n12. Ginger\n13. Onions\n14. Tomatoes\n15. Green chilies\n16. Star anise\n17. Garlic\n18. Safranin\n19. Kaffir lime leaves\n20. Almond\n21. Sesame seeds\n22. Palmyra seeds\n23. Rosewater\n24. Turmeric powder\n25. Red chili powder\n26. Black pepper powder\n27. Crushed curry leaves (optional)\n28. Cinnamon\n29. Cloves\n30. Cardamom\n31. Malabar leaf (Indian bay leaf)\n32. Indian white poppy seed (kaskas)\n33. Saffron\n34. Ketchup\n35. Yogurt\n36. Coconut oil\n37. Edible rose water\n38. Milk\n39. Artificial food colour\n40. Yellow or orange\n\nThese spices are combined with various herbs, vegetables, and seasonings to create the unique flavors and textures of biryani.",
+        "contexts": [
+          {
+            "title": "Biryani",
+            "section": "Ingredients",
+            "text": "The spices and condiments used in biryani may include fennel seeds, ghee (clarified butter), nutmeg, mace, pepper, cloves, cardamom, cinnamon, bay leaves, coriander, mint, ginger, onions, tomatoes, green chilies, star anise, and garlic. The premium varieties include saffron. Some commercial recipes for biryani include aromatic essences such as mitha attar, kewra and rose water. Dried sour prunes ("
+          },
+          {
+            "title": "Varieties of biryani",
+            "section": "On the Indian subcontinent",
+            "text": "Thalassery biryani is a variation of biryani found in the Indian state of Kerala. It is one of the many dishes of the Kerala Muslim community.\nThe primary ingredients are chicken with spices and khyma rice mixed with ghee. The spices include mace, cashew nuts, sultana raisins, fennel and cumin seeds, tomatoes, onions, ginger, garlic, shallots, cloves and cinnamon, with little chili. \nIn Kerala, an"
+          },
+          {
+            "title": "Thalassery cuisine",
+            "section": "Thalassery biryani",
+            "text": "For the recipe, see  Thalassery Biryani at the Wikibooks Cookbook subproject\n\nKhaima (jeerakasala) rice\nChicken\nOnion\nGinger\nGarlic\nGreen chilli\nLime juice\nShallot\nCoriander leaves\nMint leaves\nTomato\nGhee\nHydrogenated vegetable oil (vanaspati)\nCoconut oil\nEdible rose water\nCurd or yoghurt\nTable salt\nSpices: Garam masala powder, Persian cumin (caraway), mace, turmeric powder, red chili powder, blac"
+          },
+          {
+            "title": "Hyderabadi biryani",
+            "section": "Ingredients",
+            "text": "Base ingredients are basmati rice, meat (usually goat, but sometimes also chicken or beef), dahi, fried onion and ghee. Spices include cinnamon, cloves, cardamom (elaichi), bay leaves, nutmeg, papaya paste, caraway (shahi jeera), mace flower (javitri), star anise (biryani flower), lemon, and saffron.\nHyderabadi biryani is of two types: the kachchi (raw) biryani, and the pakki (cooked) biryani."
+          },
+          {
+            "title": "Varieties of biryani",
+            "section": "On the Indian subcontinent",
+            "text": "Today, the military hotels of Bangalore are well known for selling biryani served in dried leaf bowls called donne in Kannada. Like many other biryani varieties in South India, it uses the standard short-grain seeraga samba rice. Along with yogurt and spices, it contains a gravy, mainly composed of mint, coriander leaves and green chillies, that gives the biryani its signature green colour. To imp"
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "Q2",
+      "query_type": "simple",
+      "query": "What is ema datshi and why is it Bhutan's national dish?",
+      "rag": {
+        "answer": "Ema datshi is a traditional Nepali dish that consists of steamed rice and dal (pulses). It is a popular dish in Bhutan, especially in the southern regions. The dish is characterized by its creamy texture and rich flavors, making it a beloved part of Bhutanese cuisine.",
+        "contexts": [
+          {
+            "title": "Bhutanese cuisine",
+            "section": "Dishes",
+            "text": "Bjashamaru: chicken in butter with garlic.\nDāl bhāt (Nepali: दाल भात): a Nepali traditional dish, also popular in Bhutan, especially the south, consisting of steamed rice and dal (pulses).\nEma datshi (Dzongkha: ཨེ་མ་དར་ཚིལ་; Wylie: e-ma dar-tshil): a stew of hot chili peppers and cheese, and the national dish of Bhutan.\nGondomaru: scrambled eggs and cheese in butter.\nMomos: steamed dumplings, also"
+          },
+          {
+            "title": "Bhutanese cuisine",
+            "section": "Regional cuisines",
+            "text": "Buckwheat is eaten mainly in Bumthang, maize in the eastern districts, and rice is eaten across the country. The diet in the hills also includes chicken, yak meat, dried beef, pork, pork fat, and lamb. Soups and stews of meat, rice, fiddleheads, lentils, and dried vegetables, spiced with chili peppers and cheese, are a favorite meal during the cold seasons. Zow shungo is a rice dish mixed with lef"
+          },
+          {
+            "title": "Bhutanese cuisine",
+            "section": "Dairy and beverages",
+            "text": "Dairy foods, particularly butter and cheese from yaks and cows, are also popular, and most milk is turned into butter and cheese. Cheese made from cow's milk called datshi is a traditional cottage cheese and widely consumed in Bhutan. Mature datshi, made in the Eastern districts, is known as zoetay, and is normally greenish in colour and has a strong smell.\nA hardened yak milk cheese, chhurpi (or "
+          },
+          {
+            "title": "Bhutanese cuisine",
+            "section": "Summary",
+            "text": "A staple of Bhutanese cuisine is Bhutanese red rice, which is like brown rice in texture, but has a nutty taste. It is the only variety of rice that grows at high altitudes. Other staples include buckwheat and increasingly maize."
+          },
+          {
+            "title": "National dish",
+            "section": "By country",
+            "text": "Bahamas: crack conch with peas and rice\nBahrain: kabsa\nBangladesh: rice and fish (particularly ilish)\nBarbados: cou-cou and salt fish\nBelarus: draniki\nBelgium: frites (particularly served with mussels or steak), carbonade flamande, waterzooi, chocolate mousse, Belgian waffle\nBelize: rice and beans\nBenin: kuli-kuli\nBhutan: ema datshi\nBolivia: salteñas\nBosnia and Herzegovina: Bosnian pot, ćevapi, bu"
+          }
+        ]
+      },
+      "graphrag": {
+        "answer": "Ema datshi is a traditional Nepalese dish that consists of steamed rice and dal (pulses). It is one of the main dishes in Bhutan's cuisine and is particularly popular in the southern regions of Bhutan. The dish is known for its rich flavor and hearty texture, making it a beloved traditional dish in Bhutan.",
+        "contexts": [
+          {
+            "title": "Bhutanese cuisine",
+            "section": "Dishes",
+            "text": "Bjashamaru: chicken in butter with garlic.\nDāl bhāt (Nepali: दाल भात): a Nepali traditional dish, also popular in Bhutan, especially the south, consisting of steamed rice and dal (pulses).\nEma datshi (Dzongkha: ཨེ་མ་དར་ཚིལ་; Wylie: e-ma dar-tshil): a stew of hot chili peppers and cheese, and the national dish of Bhutan.\nGondomaru: scrambled eggs and cheese in butter.\nMomos: steamed dumplings, also"
+          },
+          {
+            "title": "Bhutanese cuisine",
+            "section": "Regional cuisines",
+            "text": "Buckwheat is eaten mainly in Bumthang, maize in the eastern districts, and rice is eaten across the country. The diet in the hills also includes chicken, yak meat, dried beef, pork, pork fat, and lamb. Soups and stews of meat, rice, fiddleheads, lentils, and dried vegetables, spiced with chili peppers and cheese, are a favorite meal during the cold seasons. Zow shungo is a rice dish mixed with lef"
+          },
+          {
+            "title": "South Asian cuisine",
+            "section": "By culture",
+            "text": "Bhutanese cuisine employs a lot of red rice (like brown rice in texture, but with a nutty taste, the only variety of rice that grows at high altitudes), buckwheat, and increasingly maize. The diet in the hills also includes chicken, yak meat, dried beef, pork, pork fat, and mutton. It has many similarities with Tibetan cuisine."
+          },
+          {
+            "title": "Nepalese cuisine",
+            "section": "Summary",
+            "text": ". Other accompaniments may be sliced lemon (nibuwa) or lime (kagati) with fresh green chilli (hariyo khursani) and a fried papad and also Islamic food items such as rice pudding, sewai, and biryani. Dhindo (ढिंडो) is the national dish of Nepal, primarily made from flour of millet and is served with achar of gundruk 'dried spinach'. A typical example of Nepali cuisine is the Chaurasi Byanjan (Nepal"
+          },
+          {
+            "title": "Indian cuisine",
+            "section": "Regional cuisines",
+            "text": "Arunachal Pradesh is located in the northeast of India, bordered by Bhutan, Myanmar, and a disputed border with Tibet.\nThe staple food is rice, along with fish, meat, and leaf vegetables. Native tribes of Arunachal are meat eaters and use fish, eggs, beef, chicken, pork, and mutton to make their dishes.\nMany varieties of rice are used. Boiled rice cakes wrapped in leaves are a popular snack. Thukp"
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "Q3",
+      "query_type": "multi-entity",
+      "query": "How do turmeric, cumin, and coriander each contribute to South Asian curries?",
+      "rag": {
+        "answer": "Turmeric contributes to the color and depth of flavor in curries by adding a bright yellow hue. Cumin adds a warm earthy flavor and warmth to the curry. Coriander provides a unique and aromatic taste, often used to add a subtle sweetness and a slightly bitter note. Together, these spices create a rich and flavorful base for curries.",
+        "contexts": [
+          {
+            "title": "Asian cuisine",
+            "section": "South Asian cuisine",
+            "text": "South Asian cuisine includes cuisines from the Indian subcontinent. Food items in this region are generally rich in spices, however it also caters a blend of multi-cuisine culture from all across the world. Food is flavored with various types of chili, black pepper, cloves, condiments and other herbs and spices. Use of flavored butter and ghee is prominent in many places. Turmeric, coriander, and "
+          },
+          {
+            "title": "Chicken curry",
+            "section": "Summary",
+            "text": "Chicken curry or curry/curried chicken is a South Asian dish originating from the Indian subcontinent. It is common in the cuisine of the Indian subcontinent, Caribbean, Southeast Asia, Great Britain, and South Africa. A typical curry from the Indian subcontinent consists of chicken stewed in an onion- and tomato-based sauce, flavoured with ginger, garlic, tomato puree, chilli peppers and a variet"
+          },
+          {
+            "title": "Coriander",
+            "section": "Use",
+            "text": "Coriander is commonly used in Latin American, West-, South-, and South-east Asian cooking. The seeds are a key ingredient in Indian curries and garam masala, along with other spice mixes.[1][6] It is also used in Ethiopian and Arabic cooking, and it can sometimes flavor baked goods and liqueurs.[1][2]\n\nIf working with whole seeds, they can be briefly roasted or heated in a dry pan to enhance the a"
+          },
+          {
+            "title": "Cumin",
+            "section": "Use",
+            "text": "Cumin plays a large seasoning role in several cuisines, including those of South Asia, West Asia, North Africa, the Middle East, and Mexico.[1][2][3] It is a component of the spice mixtures, garam masala, panch puran, ras el hanout, advieh, char masala, and curry powder.[2][3][5]\n\nWhen lightly toasted, cumin seeds develop a more complex flavor.[3] It pairs well with other warm spices like cinnamon"
+          },
+          {
+            "title": "Cumin",
+            "section": "Use",
+            "text": "Cumin plays a large seasoning role in several cuisines, including those of South Asia, West Asia, North Africa, the Middle East, and Mexico.[1][2][3] It is a component of the spice mixtures, garam masala, panch puran, ras el hanout, advieh, char masala, and curry powder.[2][3][5]\n\nWhen lightly toasted, cumin seeds develop a more complex flavor.[3] It pairs well with other warm spices like cinnamon"
+          }
+        ]
+      },
+      "graphrag": {
+        "answer": "Turmeric contributes to the color and flavor of curries through its yellow pigment, while cumin adds a warm, earthy flavor. Coriander enhances the depth and complexity of the spices, providing a unique and aromatic taste. Together, these spices create a rich and flavorful base that complements the other ingredients in a traditional South Asian curry.",
+        "contexts": [
+          {
+            "title": "Asian cuisine",
+            "section": "South Asian cuisine",
+            "text": "South Asian cuisine includes cuisines from the Indian subcontinent. Food items in this region are generally rich in spices, however it also caters a blend of multi-cuisine culture from all across the world. Food is flavored with various types of chili, black pepper, cloves, condiments and other herbs and spices. Use of flavored butter and ghee is prominent in many places. Turmeric, coriander, and "
+          },
+          {
+            "title": "Pakistan",
+            "section": "Chicken jalfrezi",
+            "text": ". I made mine by marinating chicken pieces in cumin, ground coriander, garam masala and turmeric, then frying them with a sauce of onion, garlic, chilli, tomatoes, capsicums and fresh coriander. It was deliciously spicy and light - much more refreshing than many classic curries from the region. Just the thing to eat for a moderate lunch on a bed of fluffy white rice!"
+          },
+          {
+            "title": "Coriander",
+            "section": "Use",
+            "text": "Coriander is commonly used in Latin American, West-, South-, and South-east Asian cooking. The seeds are a key ingredient in Indian curries and garam masala, along with other spice mixes.[1][6] It is also used in Ethiopian and Arabic cooking, and it can sometimes flavor baked goods and liqueurs.[1][2]\n\nIf working with whole seeds, they can be briefly roasted or heated in a dry pan to enhance the a"
+          },
+          {
+            "title": "Cumin",
+            "section": "Use",
+            "text": "Cumin plays a large seasoning role in several cuisines, including those of South Asia, West Asia, North Africa, the Middle East, and Mexico.[1][2][3] It is a component of the spice mixtures, garam masala, panch puran, ras el hanout, advieh, char masala, and curry powder.[2][3][5]\n\nWhen lightly toasted, cumin seeds develop a more complex flavor.[3] It pairs well with other warm spices like cinnamon"
+          },
+          {
+            "title": "Cumin",
+            "section": "Use",
+            "text": "Cumin plays a large seasoning role in several cuisines, including those of South Asia, West Asia, North Africa, the Middle East, and Mexico.[1][2][3] It is a component of the spice mixtures, garam masala, panch puran, ras el hanout, advieh, char masala, and curry powder.[2][3][5]\n\nWhen lightly toasted, cumin seeds develop a more complex flavor.[3] It pairs well with other warm spices like cinnamon"
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "Q4",
+      "query_type": "multi-entity",
+      "query": "What cooking techniques are used in Pakistani cuisine and which dishes use them?",
+      "rag": {
+        "answer": "Pakistani cuisine uses various cooking techniques, including:\n\n1. **Grilling**: This technique involves grilling food over high heat for a short period to achieve a crispy exterior and tender interior. Commonly used in dishes like biryani, which is prepared with meat and rice, and kheer, a creamy rice pudding.\n\n2. **Stir-Frying**: Stir-frying involves cooking food in hot oil or a wok until the flavors are well combined. This technique is widely used in curries and stews, such as naan roti and garam masala.\n\n3. **Steaming**: Steaming involves placing food in boiling water to cook without turning it inside out. This method is used in dishes like samosas, which are filled with potatoes and onions, and stuffed cabbage rolls.\n\n4. **Poaching**: Poaching involves cooking food in liquid, usually broth or wine, under low heat. This technique is used in dishes like pakora, a stew made with potatoes, onions, and tomatoes.\n\n5. **Baking**: Baking involves baking food in a dry oven to create a crisp texture. Popular examples include halwa, a sweet dessert made from flour, sugar, and milk, and khoya, a soft cheese-like substance.\n\n6. **Frying**: Frying involves frying food in oil or butter to cook it evenly. This technique is used in dishes like fajr, a spicy curry made with groundnut paste, and pav, a flatbread.\n\n7. **Simmering**: Simmering involves cooking food in a pot of water to bring it to a boil, then reducing the heat and continuing to cook until the desired consistency is achieved. This technique is used in dishes like thali, a traditional Pakistani breakfast consisting of steamed bread, chickpeas, and various fillings.\n\n8. **Boiling**: Boiling involves heating food in water to bring it to a boil, then reducing the heat and continuing to cook until the desired consistency is reached. This technique is used in dishes like biryani, which is prepared with meat and rice.\n\n9. **Sautéing**: Sautéing involves cooking food in a small amount of oil or butter until it becomes golden brown. This technique is used in dishes like saag paneer, a vegetarian dish made with spinach and cheese.\n\n10. **Chopping**: Chopping involves breaking up food into small pieces using a knife or chopping board. This technique is used in dishes like dal, which is made from ground",
+        "contexts": [
+          {
+            "title": "Pakistani cuisine",
+            "section": "Summary",
+            "text": "Pakistani cuisine (Urdu: پاکستانی پکوان, romanized: pākistānī pakwān) is a blend of regional cooking styles and flavours from across the Indian subcontinent, Central and West Asia. It is a combination of Iranian, South Asian and Arab culinary traditions. The cuisine of Pakistan also maintains many Mughlai cuisine influences within its recipes and cooking techniques, particularly the use of dried f"
+          },
+          {
+            "title": "Pakistani cuisine",
+            "section": "Foreign influences",
+            "text": "In addition to the traditional food, fast food is also very popular across the country. Occasionally, people in Pakistan dine out at restaurants with foreign-influenced food, such as Western, Arab and Chinese dishes. \nOutside Pakistan, Pakistani cuisine is prevalent in countries where there are large Pakistani communities present.\nPakistani food makes use of fresh, hand-pounded masalas. Ghee is us"
+          },
+          {
+            "title": "Pakistani meat dishes",
+            "section": "Meat dishes",
+            "text": "Pakistani dishes can best be categorised by whether they contain gravy or not. Dishes with gravy which have lentils or legumes as the main ingredient are known as dals in Urdu. The remaining gravied dishes are called salaans. Salaans containing meat will either have meat on its own or in combination with a second major ingredient, such as a vegetable, or a grain or a legume. Salaans which contain "
+          },
+          {
+            "title": "Pakistani Chinese cuisine",
+            "section": "Summary",
+            "text": "Pakistani Chinese cuisine (Urdu: چینی پکوان) comprises the styles and variations of Chinese cuisine that are cooked and consumed in Pakistan. Chinese migrants to Pakistan have developed a distinct Pakistani-style Chinese cuisine."
+          },
+          {
+            "title": "Pakistani rice dishes",
+            "section": "Summary",
+            "text": "Pakistani rice dishes are popular across the country, and based on Pakistan's role major producer, consumer, and exporter rice, with Basmati being the most commonly used variety. Rice is often served alongside or mixed with other dishes.\nOne of the simplest and most common meals in Pakistani cuisine is plain cooked rice (chawal) paired with dal (lentils). Khichdi is a comforting dish made by cooki"
+          }
+        ]
+      },
+      "graphrag": {
+        "answer": "Cooking techniques used in Pakistani cuisine include slow cooking, grilling, frying, roasting, baking, steaming, and boiling. These techniques are employed to achieve the desired texture and flavor in various dishes. Key dishes that utilize these techniques include:\n\n1. **Slow Cooking**: This technique involves simmering food over low heat until tender, often with the help of a pot lid or a heavy-bottomed pan. Examples include biryani, which is prepared with beef, lamb, chicken, fish, or shrimp, and khichdi, a creamy rice dish made with rice and lentils.\n\n2. **Grilling**: Food is grilled over high heat to create charred edges and crispy internal portions. Commonly used meats include chicken, lamb, and beef. Examples include kheer, a sweet and savory rice pudding, and shahi paneer, a cheese-based dish.\n\n3. **Frying**: Foods are fried quickly in oil to create crispy, golden-brown layers. Popular fried items include naan bread, roti, and naan roti, which are flatbread rolls.\n\n4. **Roasting**: Food is roasted over low heat to brown the outer layer and retain its natural flavors. Commonly used meats include chicken, lamb, and beef. Examples include biryani, which is cooked with beef, and kheer, a sweet and savory rice pudding.\n\n5. **Baking**: Food is baked in a hot oven to create a golden crust and crisp interior. Commonly used meats include chicken, lamb, and beef. Examples include baklava, a sweet pastry filled with nuts and honey, and halwa, a dessert made from sugar syrup.\n\n6. **Steaming**: Food is steamed in water to retain its moisture and color. Commonly used meats include chicken, lamb, and beef. Examples include naan bread, roti, and naan roti.\n\n7. **Boiling**: Food is boiled in water to cook it thoroughly. Commonly used meats include chicken, lamb, and beef. Examples include biryani, which is cooked with beef, and kheer, a sweet and savory rice pudding.\n\n8. **Boiling**: Food is boiled in water to cook it thoroughly. Commonly used meats include chicken, lamb, and beef. Examples include biryani, which is cooked with beef, and kheer, a sweet and savory rice pudding.\n\n9. **Stewing**: Food is slowly cooked in a liquid, typically broth or stock, to develop",
+        "contexts": [
+          {
+            "title": "Pakistani cuisine",
+            "section": "Summary",
+            "text": "Pakistani cuisine (Urdu: پاکستانی پکوان, romanized: pākistānī pakwān) is a blend of regional cooking styles and flavours from across the Indian subcontinent, Central and West Asia. It is a combination of Iranian, South Asian and Arab culinary traditions. The cuisine of Pakistan also maintains many Mughlai cuisine influences within its recipes and cooking techniques, particularly the use of dried f"
+          },
+          {
+            "title": "Pakistani cuisine",
+            "section": "Foreign influences",
+            "text": "In addition to the traditional food, fast food is also very popular across the country. Occasionally, people in Pakistan dine out at restaurants with foreign-influenced food, such as Western, Arab and Chinese dishes. \nOutside Pakistan, Pakistani cuisine is prevalent in countries where there are large Pakistani communities present.\nPakistani food makes use of fresh, hand-pounded masalas. Ghee is us"
+          },
+          {
+            "title": "Pakistani rice dishes",
+            "section": "Summary",
+            "text": "Pakistani rice dishes are popular across the country, and based on Pakistan's role major producer, consumer, and exporter rice, with Basmati being the most commonly used variety. Rice is often served alongside or mixed with other dishes.\nOne of the simplest and most common meals in Pakistani cuisine is plain cooked rice (chawal) paired with dal (lentils). Khichdi is a comforting dish made by cooki"
+          },
+          {
+            "title": "Pakistani cuisine",
+            "section": "Meat dishes",
+            "text": "The meat dishes in Pakistan include beef, mutton, poultry and seafood dishes. Chicken karahi is a famous poultry dish. The meat is usually cut in 3 cm cubes and cooked in a stew. Minced meat is used for kebabs, qeema, and other dishes. Meat dishes may also be cooked with pulses, legumes and rice. The camel, rabbit, many birds like Aari (Fulica atra), Kunj (Demoiselle crane), Titar (Grey francolin)"
+          },
+          {
+            "title": "Pakistani cuisine",
+            "section": "Vegetable and legume dishes",
+            "text": "There are plenty of vegetarian-friendly vegetable and legume dishes popular in Pakistan. These are often cooked using traditional spices and flavoring agents such as chilis, turmeric, garlic, ginger, cumin, cloves, cinnamon, and fennel seeds. Dishes such as baingan bartha and sarson da saag are typical examples eaten in most homes. Aloo mutter is made with potatoes and peas.\nThere are plenty of ve"
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "Q5",
+      "query_type": "multi-hop",
+      "query": "Which spices originally from the Indus Valley are still central to modern Indian dishes?",
+      "rag": {
+        "answer": "Spices from the Indus Valley civilization remain central to modern Indian dishes due to their historical importance and widespread use in traditional Indian cooking. These spices include:\n\n1. **Turmeric**: Historically used in various cuisines across India, including curry, biryani, and curries.\n2. **Cardamom**: A staple in Indian desserts such as lassi and chutney.\n3. **Black Pepper**: Widely employed in Indian curries, soups, and stews.\n4. **Mustard Seeds**: Used extensively in Indian cuisine, particularly in curries and masala dishes.\n5. **Ginger**: Often used in Indian cooking, especially in curries and soups.\n6. **Cinnamon**: Used in various Indian dishes, particularly in desserts and pastries.\n7. **Asafoetida**: A traditional spice that is commonly added to curries and other Indian dishes.\n8. **Sesame Seeds**: Used in numerous Indian dishes, particularly in curries and pastries.\n9. **Lime Juice**: A crucial ingredient in many Indian dishes, often used in marinades and dressings.\n10. **Salt**: A fundamental element in many Indian recipes, used in both savory and sweet dishes.\n\nThese spices have played a significant role in shaping the flavors and textures of Indian cuisine, making them essential components of many popular dishes.",
+        "contexts": [
+          {
+            "title": "Pakistani cuisine",
+            "section": "Historical influences",
+            "text": "Pakistan's national cuisine directly inherits from Indo-Aryan, Turko-Persian, Iranic, and Arab, and it is heavily influenced by Muslim culinary practices. Evidence of controlled preparatory cuisine in the region can be traced back to as early as the Bronze Age with the Indus Valley Civilization. Around 3000 BCE, sesame, eggplant, and humped cattle were domesticated in the Indus Valley; spices like"
+          },
+          {
+            "title": "Indian cuisine",
+            "section": "History",
+            "text": "Honey—the spiritual and supposed therapeutic use of honey in ancient India was documented in both the Vedas and the Ayurveda texts*Mango—the Jain goddess Ambika is traditionally represented as sitting under a mango tree\nMustard—brown mustard is a spice that was cultivated in the Indus Valley civilisation and is one of the important spices used in the Indian subcontinent today\nPomegranate—in some H"
+          },
+          {
+            "title": "Indian cuisine",
+            "section": "History",
+            "text": "By 3000 BCE, turmeric, cardamom, black pepper and mustard were harvested in India.\nFrom around 2350 BCE evidence for imports from the Indus to Ur in Mesopotamia has been found, as well as Clove heads thought to originate from the Moluccas in Maritime Southeast Asia, which were found in a 2nd millennium BC site in Terqa. Akkadian Empire records mention timber, carnelian and ivory as being imported "
+          },
+          {
+            "title": "Curry",
+            "section": "Cultural exchanges",
+            "text": "Spices named in the 12th century Mānasollāsa from the Western Chalukya Empire of South India include coriander, cumin, asafoetida, salt, and black pepper.\nThe 15th century Ni'matnāmah Naṣir al-Dīn Shāhī from the Malwa Sultanate of Northern India describes flavouring vegetables with asafoetida and sesame seeds fried in ghee (clarified butter), with lime juice and salt."
+          },
+          {
+            "title": "South Asian cuisine",
+            "section": "History",
+            "text": "Many foods from the subcontinent have been known for over five thousand years. The Indus Valley people, who settled in the northwestern Indian subcontinent, hunted turtles and alligators. They also collected wild grains, herbs and plants. Many foods and ingredients from the Indus period (c. 3300–1700 B.C.) are still common today. Some foods consisted of wheat, barley, rice, tamarind, eggplant, and"
+          }
+        ]
+      },
+      "graphrag": {
+        "answer": "Some spices from the Indus Valley that are still central to modern Indian dishes include:\n\n1. Cumin - Native to India, it is often used in Indian cuisine.\n2. Coriander - Also native to India, it is commonly used in Indian cuisine.\n3. Mustard - Native to India, it is used in Indian cuisine.\n4. Black pepper - Native to India, it is used in Indian cuisine.\n5. Cardamom - Native to India, it is used in Indian cuisine.\n6. Ginger - Native to India, it is often used in Indian cuisine.\n7. Turmeric - Native to India, it is used in Indian cuisine.\n8. Black pepper - Used extensively in Indian cuisine.\n9. Green pepper - Native to India, it is used in Indian cuisine.\n10. Rose - Native to India, it is often used in Indian cuisine.\n\nThese spices are widely used in Indian cuisine and are integral to many traditional recipes.",
+        "contexts": [
+          {
+            "title": "Pakistani cuisine",
+            "section": "Historical influences",
+            "text": "Pakistan's national cuisine directly inherits from Indo-Aryan, Turko-Persian, Iranic, and Arab, and it is heavily influenced by Muslim culinary practices. Evidence of controlled preparatory cuisine in the region can be traced back to as early as the Bronze Age with the Indus Valley Civilization. Around 3000 BCE, sesame, eggplant, and humped cattle were domesticated in the Indus Valley; spices like"
+          },
+          {
+            "title": "South Asian cuisine",
+            "section": "History",
+            "text": "Many foods from the subcontinent have been known for over five thousand years. The Indus Valley people, who settled in the northwestern Indian subcontinent, hunted turtles and alligators. They also collected wild grains, herbs and plants. Many foods and ingredients from the Indus period (c. 3300–1700 B.C.) are still common today. Some foods consisted of wheat, barley, rice, tamarind, eggplant, and"
+          },
+          {
+            "title": "Central Asian cuisine",
+            "section": "Background",
+            "text": "Timur's empire is considered the last significant Central Asian Empire of the 14th century, covering the territories of modern-day Baghdad, the Volga and Delhi. The Mughal Empire, founded by Babur, a descendant of Timur, was noted for cultural achievements, among this a sophisticated cuisine that blended Indian and Persian elements into a unique style. Fragrant spices like nutmeg, cinnamon and mac"
+          },
+          {
+            "title": "South Asian cuisine",
+            "section": "History",
+            "text": "Indians have used leafy vegetables, lentils, and milk products, such as-yogurt and ghee, throughout their history. They also used spices such as cumin and coriander. Black pepper, which is native to India, was often used by 400 A.D. The Greeks brought saffron and the Chinese introduced tea. The Portuguese and British made red chili, potato and cauliflower popular after 1700 A.D.  The Mughals, who "
+          },
+          {
+            "title": "Asian cuisine",
+            "section": "South Asian cuisine",
+            "text": "South Asian cuisine includes cuisines from the Indian subcontinent. Food items in this region are generally rich in spices, however it also caters a blend of multi-cuisine culture from all across the world. Food is flavored with various types of chili, black pepper, cloves, condiments and other herbs and spices. Use of flavored butter and ghee is prominent in many places. Turmeric, coriander, and "
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "Q6",
+      "query_type": "multi-hop",
+      "query": "How did Mughal culinary traditions influence the use of ghee and dried fruits in South Asian cuisine?",
+      "rag": {
+        "answer": "In South Asian cuisine, the use of ghee and dried fruits has been significantly influenced by Mughal culinary traditions. Ghee, a type of clarified butter, was initially used primarily for cooking purposes, but it later became a staple in many South Asian dishes due to its versatility and ability to add flavor. Dried fruits, such as raisins, dates, and apricots, were also integral to Mughal cuisine, often used in sweet dishes and desserts.\n\nFor instance, the traditional South Asian dish called \"Biryani,\" which originated in the Mughal capital of Delhi, combines the rich flavors of the Indian subcontinent with the unique taste of Persian cuisine. The use of ghee in biryani helps to balance the richness of the dish while adding a subtle, slightly spicy kick that enhances the overall flavor profile.\n\nSimilarly, the use of dried fruits in South Asian cuisine reflects the Mughal preference for preserving and using fresh fruits. The use of dried fruits can enhance the texture and depth of dishes, providing a natural sweetness that complements the savory components of other ingredients.\n\nMoreover, the Mughal cuisine's emphasis on spice usage and the incorporation of local spices into their recipes have contributed to the popularity of these ingredients in South Asian cuisine. For example, the use of cumin, coriander, and turmeric in biryani and other dishes showcases the Mughal appreciation for these spices, which are essential in creating authentic South Asian flavors.\n\nIn conclusion, the influence of Mughal culinary traditions on South Asian cuisine is evident through the use of ghee and dried fruits, which have become staples in many South Asian dishes. These ingredients have adapted to fit the unique tastes and preferences of the region, contributing to the rich and flavorful nature of South Asian cuisine.",
+        "contexts": [
+          {
+            "title": "Bangladeshi cuisine",
+            "section": "History",
+            "text": "Bangladeshi culinary habits were strongly influenced by the cuisine and culture of the area's history of Mughal rulers. Dhaka was the Mughal capital of the Bengal Subah and a major trading center in South Asia. Traders, immigrants and visitors brought culinary styles from around the world, which influenced the city's cuisine. After Dhaka became the capital of East Bengal; Persian, Turkish and Arab"
+          },
+          {
+            "title": "Mughlai cuisine",
+            "section": "History",
+            "text": "The Mughal Empire in northern Hindustan was Indo-Persian. It had a hybridized, pluralistic Persianate culture. As such, Mughlai cuisine introduced Central Asian styles of food to Hindustan, and new methods of cooking. They combined these with local spices and vegetables to create a distinctive cuisine for the Mughal court.\n\nSo, for example, biryani developed in the royal Mughal kitchens in India, "
+          },
+          {
+            "title": "Mughlai cuisine",
+            "section": "Summary",
+            "text": "Mughlai cuisine consists of delicately-spiced dishes developed or popularised in the early-modern Indo-Persian cultural centres of the Mughal Empire. It represents a combination of cuisine of the Indian subcontinent with the cooking styles and recipes of Persian cuisine. The Mughals introduced foods such as stuffed meat and poultry, leavened bread, pilau, and dried fruits to the region. They broug"
+          },
+          {
+            "title": "Pakistani cuisine",
+            "section": "Summary",
+            "text": "Pakistani cuisine (Urdu: پاکستانی پکوان, romanized: pākistānī pakwān) is a blend of regional cooking styles and flavours from across the Indian subcontinent, Central and West Asia. It is a combination of Iranian, South Asian and Arab culinary traditions. The cuisine of Pakistan also maintains many Mughlai cuisine influences within its recipes and cooking techniques, particularly the use of dried f"
+          },
+          {
+            "title": "Curry",
+            "section": "Cultural exchanges",
+            "text": "The establishment of the Mughal Empire, in the early 16th century, brought some new and subtly spiced dishes, especially in the north. The Indo-Persian Mughal cuisine of the emperor Akbar, as described in the Ain-i-Akbari, could cook aubergines (eggplants) with asafoetida, cardamom, cloves, coriander, ginger, lime juice, onions, and pepper. The cuisine established dishes like biryani in India, der"
+          }
+        ]
+      },
+      "graphrag": {
+        "answer": "Ghee, which is a type of clarified butter, has been a staple in South Asian cuisine since ancient times, and its role in Mughal culinary traditions significantly influenced the use of ghee and dried fruits. Ghee is a versatile fat that can be used in numerous ways, from cooking to baking. In Mughal cuisine, ghee was commonly used in dishes to add flavor and richness. It was often used to marinate meats, soups, and sauces, providing a rich, nutty flavor that complemented the traditional spices and seasonings found in Indian dishes. Additionally, ghee was used in desserts, particularly in the preparation of halva, which is a sweet dessert made with nuts, sugar, and ghee. This use of ghee allowed Mughal chefs to incorporate traditional flavors into modern dishes while maintaining the tradition of using ghee in authentic Mughal cuisine.",
+        "contexts": [
+          {
+            "title": "Mughlai cuisine",
+            "section": "History",
+            "text": "The Mughal Empire in northern Hindustan was Indo-Persian. It had a hybridized, pluralistic Persianate culture. As such, Mughlai cuisine introduced Central Asian styles of food to Hindustan, and new methods of cooking. They combined these with local spices and vegetables to create a distinctive cuisine for the Mughal court.\n\nSo, for example, biryani developed in the royal Mughal kitchens in India, "
+          },
+          {
+            "title": "Mughlai cuisine",
+            "section": "Summary",
+            "text": "Mughlai cuisine consists of delicately-spiced dishes developed or popularised in the early-modern Indo-Persian cultural centres of the Mughal Empire. It represents a combination of cuisine of the Indian subcontinent with the cooking styles and recipes of Persian cuisine. The Mughals introduced foods such as stuffed meat and poultry, leavened bread, pilau, and dried fruits to the region. They broug"
+          },
+          {
+            "title": "Asian cuisine",
+            "section": "South Asian cuisine",
+            "text": "South Asian cuisine includes cuisines from the Indian subcontinent. Food items in this region are generally rich in spices, however it also caters a blend of multi-cuisine culture from all across the world. Food is flavored with various types of chili, black pepper, cloves, condiments and other herbs and spices. Use of flavored butter and ghee is prominent in many places. Turmeric, coriander, and "
+          },
+          {
+            "title": "South Asian cuisine",
+            "section": "History",
+            "text": "Indians have used leafy vegetables, lentils, and milk products, such as-yogurt and ghee, throughout their history. They also used spices such as cumin and coriander. Black pepper, which is native to India, was often used by 400 A.D. The Greeks brought saffron and the Chinese introduced tea. The Portuguese and British made red chili, potato and cauliflower popular after 1700 A.D.  The Mughals, who "
+          },
+          {
+            "title": "Curry",
+            "section": "Cultural exchanges",
+            "text": "The establishment of the Mughal Empire, in the early 16th century, brought some new and subtly spiced dishes, especially in the north. The Indo-Persian Mughal cuisine of the emperor Akbar, as described in the Ain-i-Akbari, could cook aubergines (eggplants) with asafoetida, cardamom, cloves, coriander, ginger, lime juice, onions, and pepper. The cuisine established dishes like biryani in India, der"
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "Q7",
+      "query_type": "multi-hop",
+      "query": "What fermented ingredients from Nepal and Bhutan share techniques with similar preparations in Sri Lanka?",
+      "rag": {
+        "answer": "The fermentation techniques shared between fermented ingredients from Nepal and Bhutan and those found in Sri Lanka include:\n\n1. Fermentation of dairy products like yogurt, kefir, and sourdough bread.\n2. Fermentation of fruits like mangoes, pineapples, and bananas.\n3. Fermentation of grains like millet, sorghum, and quinoa.\n4. Fermentation of vegetables like carrots, potatoes, and sweet potatoes.\n5. Fermentation of legumes like lentils and chickpeas.\n6. Fermentation of meats like pork, chicken, and goat.\n7. Fermentation of seafood like shrimp and crab.\n8. Fermentation of aquatic plants like seaweed and algae.\n9. Fermentation of certain herbs and spices like turmeric and cumin.\n10. Fermentation of some fungi like yeast and acetic acid bacteria.\n\nThese fermented ingredients are used in various ways across the two countries, reflecting similarities in their cultural and culinary practices.",
+        "contexts": [
+          {
+            "title": "Sri Lanka and The Maldives",
+            "section": "Introduction",
+            "text": "I grouped Sri Lanka and The Maldives together because both are, to varying degrees, lost in the great expanse of the Indian Ocean, and their cuisines have influenced each other, as well as having been influenced by similar external forces, over the centuries. Sri Lanka has taken cues from the cuisines of neighbouring Southern India, as well as various migrants/invaders over the years, notably Indo"
+          },
+          {
+            "title": "Sri Lanka and The Maldives",
+            "section": "Summary",
+            "text": "I grouped Sri Lanka and The Maldives together because both are, to varying degrees, lost in the great expanse of the Indian Ocean, and their cuisines have influenced each other, as well as having been influenced by similar external forces, over the centuries. Sri Lanka has taken cues from the cuisines of neighbouring Southern India, as well as various migrants/invaders over the years, notably Indo"
+          },
+          {
+            "title": "Momo (food)",
+            "section": "Production",
+            "text": "Meat: Different types of meat fillings are popular in different regions. In Nepal, Tibet, Sikkim, and Bhutan common meat fillings are pork, chicken, goat and water buffalo. In the Himalayan region of Nepal and India, lamb and yak meat are more common. Minced meat is combined with any or all of the following: onions/shallots, garlic, ginger and cilantro/coriander. Some people also add finely puréed"
+          },
+          {
+            "title": "Ara (drink)",
+            "section": "Summary",
+            "text": "Ara, or Arag, (Tibetan and Dzongkha: ཨ་རག་; Wylie: a-rag; \"alcohol, liquor\") is a traditional alcoholic beverage consumed in Bhutan and Indian state of Arunachal Pradesh. Ara is made from native high-altitude tolerant barley, rice, maize, millet, or wheat, and may be either fermented or distilled. The beverage is usually a clear, creamy, or white color."
+          },
+          {
+            "title": "Sri Lankan cuisine",
+            "section": "Beverages",
+            "text": "Beverages commonly served in Sri Lanka include:\n\nFaluda – a mixture of syrup, ice cream, jelly pieces and basil seeds, served cold\nFruit juice – including lime and passionfruit juice\nKing coconut water\nTea\nToddy – a mildly alcoholic drink made from palm tree sap\nArrack – an alcoholic spirit made from the fermented sap of the coconut flower.\nWood apple juice\nKirala juice"
+          }
+        ]
+      },
+      "graphrag": {
+        "answer": "Fermented ingredients from Nepal and Bhutan share techniques with similar preparations in Sri Lanka. These include:\n\n1. **Cheese**: Both Nepal and Bhutan are known for their cheese production. In Nepal, the main types of cheese include gandak, ganja, and kachchh. In Bhutan, they produce gudruk and sinki. Both cheeses are made through fermentation processes, adding unique flavors and textures to the final product.\n\n2. **Curry Leaves**: Both countries have a rich tradition of using curry leaves in their cooking. In Nepal, these leaves are used in various curries, including those found in Bhutan. Similarly, in Sri Lanka, curry leaves are integral to many of the traditional curries and stews.\n\n3. **Lime**: Both regions have a fondness for lime in their cuisine. Lime is used extensively in both Nepal and Bhutan, particularly in desserts like lemon meringue pie and in the preparation of curries.\n\n4. **Chili Powder**: Both countries use chili powder in their dishes. Chili powder is a common component in both Nepal and Bhutan's cuisine, though its presence varies slightly depending on region. In Sri Lanka, chili powder is a prominent feature in many of the traditional curries and stews.\n\n5. **Dried Fish**: Both Nepal and Bhutan are known for their dried fish, which can be used in various dishes. In Nepal, dried fish is often featured in curries and stews. In Sri Lanka, dried fish is a significant ingredient in many of the traditional curries and stews.\n\n6. **Coconut Milk**: Both regions rely heavily on coconut milk in their recipes. Coconut milk is a crucial ingredient in both Nepal and Bhutan's cuisine, contributing to the creamy texture and flavor of many dishes.\n\n7. **Dairy Products**: Both Nepal and Bhutan have a strong tradition of dairy products, including yogurt, kefir, and milk-based dishes. In Sri Lanka, dairy products are also prevalent in many of the traditional curries and stews.\n\n8. **Tomatoes**: Both Nepal and Bhutan enjoy a love affair with tomatoes. Tomatoes are used in various dishes across both regions, contributing to the vibrant flavors of their cuisine.\n\n9. **Beef**: Both Nepal and Bhutan have a tradition of consuming beef. Beef is a common ingredient in both regions' traditional dishes, contributing to the richness of their culinary offerings.\n\nThese shared techniques between Nepal and Bhutan and Sri Lanka reflect their mutual influence and cultural",
+        "contexts": [
+          {
+            "title": "Sri Lanka and The Maldives",
+            "section": "Introduction",
+            "text": "I grouped Sri Lanka and The Maldives together because both are, to varying degrees, lost in the great expanse of the Indian Ocean, and their cuisines have influenced each other, as well as having been influenced by similar external forces, over the centuries. Sri Lanka has taken cues from the cuisines of neighbouring Southern India, as well as various migrants/invaders over the years, notably Indo"
+          },
+          {
+            "title": "Sri Lanka and The Maldives",
+            "section": "Summary",
+            "text": "I grouped Sri Lanka and The Maldives together because both are, to varying degrees, lost in the great expanse of the Indian Ocean, and their cuisines have influenced each other, as well as having been influenced by similar external forces, over the centuries. Sri Lanka has taken cues from the cuisines of neighbouring Southern India, as well as various migrants/invaders over the years, notably Indo"
+          },
+          {
+            "title": "Bhutanese cuisine",
+            "section": "Dishes",
+            "text": "Bjashamaru: chicken in butter with garlic.\nDāl bhāt (Nepali: दाल भात): a Nepali traditional dish, also popular in Bhutan, especially the south, consisting of steamed rice and dal (pulses).\nEma datshi (Dzongkha: ཨེ་མ་དར་ཚིལ་; Wylie: e-ma dar-tshil): a stew of hot chili peppers and cheese, and the national dish of Bhutan.\nGondomaru: scrambled eggs and cheese in butter.\nMomos: steamed dumplings, also"
+          },
+          {
+            "title": "Cuisine of Nepal",
+            "section": "Summary",
+            "text": "Nepali cuisine uses spices such as cumin, fenugreek, and coriander; and rice and lentils are eaten as staples.  This southern-influenced brand of Nepali cuisine is different from Indian cuisine mainly in the much more moderate usage of oil and spices.\n\nInfluences from the north include bamboo-shoots, preserved vegetables (various pickled/fermented vegetables), and dried vegetables (gundruk and sin"
+          },
+          {
+            "title": "Indian cuisine",
+            "section": "Regional cuisines",
+            "text": "In Sikkim, various ethnic groups such as the Nepalese, Bhutias, and Lepchas have their own distinct cuisines. Nepalese cuisine is very popular in this area.\nRice is the staple food of the area, and meat and dairy products are also widely consumed. For centuries, traditional fermented foods and beverages have constituted about 20 percent of the local diet.\nDepending on altitudinal variation, finger"
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "Q8",
+      "query_type": "simple",
+      "query": "What is the typical fermentation time required for sinki to develop?",
+      "rag": {
+        "answer": "sinki typically requires 2 to 3 days of fermentation to develop.",
+        "contexts": [
+          {
+            "title": "Sinki (food)",
+            "section": "Processing and preparation",
+            "text": "After the hole is hot enough, the fire is extinguished and the bottom is lined with bamboo and straw. On top of this goes the radishes, which are then pressed down firmly with more vegetation, boards, rocks and mud to create a mostly air-tight barrier. It takes twenty to thirty days for the sinki to properly ferment by a series of lactic acids.  Then finally, before it can be eaten, the sinki is d"
+          },
+          {
+            "title": "Sinki (food)",
+            "section": "Consumption",
+            "text": "A common dish that utilizes sinki is a simple soup made by first soaking the fermented radishes in water for about 10 minutes, while chopped vegetables like onion, tomato and chili peppers are sauteed in oil with the strained radish slivers, with just a little salt and turmeric powder. This soup, which is commonly served with white rice, is made by adding water and cooking the vegetables for anoth"
+          },
+          {
+            "title": "Sinki (food)",
+            "section": "Processing and preparation",
+            "text": "The process making sinki starts by allowing the radishes to wilt for a few days. Then the leafy tops are cut off and the radish tap-root sections are shredded. If there is a large amount of radishes to process, rather than shredding by hand, a dhiki is usually used to break them up. If the sinki will be made into a pickle after fermentation, instead of shredding, the radish is just cut up.  Meanwh"
+          },
+          {
+            "title": "Sikkimese cuisine",
+            "section": "Fermented foods and common dishes",
+            "text": "Various fermented alcoholic beverages are produced by the introduction of marchaa to cereal grain and subsequent saccharification and fermentation in an airtight vessel. Millet, rice, and maize are commonly used. The grain is washed, cooked, combined with marchaa, then saccharified in an earthware pot for about 1–2 days, then fermented for 2–8 days. Examples of traditional fermented foods are kine"
+          },
+          {
+            "title": "Sinki (food)",
+            "section": "Summary",
+            "text": "Sinki (Nepali: सिन्की) is a Nepali preserved fermented vegetable, similar to gundruk. Gundruk is prepared from leafy vegetables but sinki is prepared from radish tap roots. \nTo make this generations-old indigenous dish, aged radish slivers are pressed into a hole lined with bamboo and straw, then coffined by a cover of vegetation, rocks, wood and, finally, mud. After a month of bacterial curing, t"
+          }
+        ]
+      },
+      "graphrag": {
+        "answer": "sinki is typically soaked in water for about 10 minutes before being added to chopped vegetables like onion, tomato, and chili peppers for sauteing in oil with just a little salt and turmeric powder. This process helps to create a sour taste that enhances the flavor of the vegetables. Sinki is then allowed to sit undisturbed for another 10 minutes until all the ingredients are fully tender.",
+        "contexts": [
+          {
+            "title": "Sinki (food)",
+            "section": "Consumption",
+            "text": "A common dish that utilizes sinki is a simple soup made by first soaking the fermented radishes in water for about 10 minutes, while chopped vegetables like onion, tomato and chili peppers are sauteed in oil with the strained radish slivers, with just a little salt and turmeric powder. This soup, which is commonly served with white rice, is made by adding water and cooking the vegetables for anoth"
+          },
+          {
+            "title": "Burmese cuisine",
+            "section": "Dishes and ingredients",
+            "text": "Gyin thoke (ချင်းသုပ်‌ [dʒɪ́ɰ̃ ðoʊʔ]) – a salad of pickled ginger with sesame seeds\nKhauk swè thoke (ခေါက်ဆွဲသုပ် [kʰaʊʔsʰwɛ́ ðoʊʔ]) – wheat noodle salad with dried shrimps, shredded cabbage and carrots, dressed with fried peanut oil, fish sauce and lime\nLet thoke son (လက်သုပ်စုံ [lɛʔ θoʊʔzòʊɴ]) – similar to htamin thoke with shredded green papaya, shredded carrot, ogonori sea moss and often wheat"
+          },
+          {
+            "title": "Pongal (dish)",
+            "section": "Variations",
+            "text": "Typically pongal varieties are made with cow milk and its derivatives. Venn pongal (\"Venn\" means white) is made up of rice and lentil porridge similar to the another South Asian staple khichdi. Spices like black pepper, ginger, turmeric, asafoetida, cashews, cumin, curry leaves, are used along with ghee (clarified butter), mung beans, and salt. In South India, it is commonly eaten for breakfast wi"
+          },
+          {
+            "title": "Acehnese cuisine",
+            "section": "Summary",
+            "text": "Acehnese cuisine is the cuisine of the Acehnese people of Aceh in Sumatra, Indonesia. This cuisine is popular and widely known in Indonesia. Arab, Persian, and Indian traders influenced food culture in Aceh although flavours have substantially changed their original forms. The spices combined in Acehnese cuisine are commonly found in Indian and Arab cuisine, such as ginger, pepper, coriander, cumi"
+          },
+          {
+            "title": "Indian Indonesian cuisine",
+            "section": "List of Indian Indonesian foods",
+            "text": "Naan, a leavened, oven-baked flatbread. It is usually eaten with an array of sauces such as curries.\nNasi biryani, a flavoured rice dish cooked or served with mutton, chicken, vegetable or fish curry.\nNasi kari, rice and curry.\nNasi kabuli palaw, a pilaf rice dish, consists of steamed rice mixed with raisins, carrots, and beef or lamb.\nNasi kebuli, steamed rice dish cooked in goat broth, milk, and"
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "Q9",
+      "query_type": "multi-entity",
+      "query": "In what ways can momos be distinguished from similar dishes in neighbouring cuisines?",
+      "rag": {
+        "answer": "Momos are typically steamed, although they can also be deep-fried or pan-fried. They are often served with a sauce called achar, which influences the spices and herbs used in South Asian cuisines. Momos are popular in Nepal, Bhutan, Bangladesh, Pakistan, and India, particularly in the Himalayan region. They are also used in soup forms, such as jhol momo and mokthuk.",
+        "contexts": [
+          {
+            "title": "Momo (food)",
+            "section": "Summary",
+            "text": "Momos are a type of steamed filled dumpling in Tibetan and Nepali cuisine that is also popular in neighbouring Bhutan, Bangladesh, Pakistan and India. The majority of Tibetan momos are half-moon in shape like jiaozi, while Nepali momos are normally round like baozi. Momos are usually served with a sauce known as achar influenced by the spices and herbs used within many South Asian cuisines. It can"
+          },
+          {
+            "title": "South Asia Minor",
+            "section": "Momos and chataamari",
+            "text": "Momos are one of those notorious protein-filled carb casings I'm always talking about that seem to have transcended barriers of culture, time and space to become a core component of the human psyche's preference for food. Although momos are thought to have originated in Tibet, they are popular across the entire Indian subcontinent, especially in the Himalayan region and considered the national dis"
+          },
+          {
+            "title": "Momo (food)",
+            "section": "Variations",
+            "text": "Momos are traditionally steamed but can also be deep-fried or pan-fried and cooked in soup. They are usually served with chilli garlic sauce and pickled daikon in Tibet. In Nepal, popular dipping sauces include tomato-based chutneys or sesame or peanut or soybean-based sauces called achar. Sauces can be thick or thin in consistency depending on the eatery. \n\nMomos may be used in soups. Jhol momo ("
+          },
+          {
+            "title": "Nepalese cuisine",
+            "section": "Summary",
+            "text": "Momo is a Himalayan dumpling, filled with minced meat in a flour dough, given different shapes and then cooked by steaming. It is one of the most popular foods in Nepal and the regions of Sikkim, Darjeeling and Kalimpong in India where Nepali-speaking Indians have a presence. Momo were originally filled with buffalo meat but are now commonly filled with goat or chicken, as well as vegetarian prepa"
+          },
+          {
+            "title": "Momo (food)",
+            "section": "Production",
+            "text": "Khoa: Momos filled with milk solids mixed with sugar are popular as a dessert in the Kathmandu Valley.\nThe dough is rolled into small circular flat pieces. The filling is enclosed in the circular dough cover either in a round pocket or a half-moon or crescent shape. Fatty meat is preferred because it produces flavourful, juicy momos. A little oil is sometimes added to the lean ground/minced meat t"
+          }
+        ]
+      },
+      "graphrag": {
+        "answer": "Momos are traditionally steamed but can also be deep-fried or pan-fried and cooked in soup. They are usually served with a sauce known as achar influenced by the spices and herbs used within many South Asian cuisines.",
+        "contexts": [
+          {
+            "title": "Momo (food)",
+            "section": "Summary",
+            "text": "Momos are a type of steamed filled dumpling in Tibetan and Nepali cuisine that is also popular in neighbouring Bhutan, Bangladesh, Pakistan and India. The majority of Tibetan momos are half-moon in shape like jiaozi, while Nepali momos are normally round like baozi. Momos are usually served with a sauce known as achar influenced by the spices and herbs used within many South Asian cuisines. It can"
+          },
+          {
+            "title": "South Asia Minor",
+            "section": "Momos and chataamari",
+            "text": "Momos are one of those notorious protein-filled carb casings I'm always talking about that seem to have transcended barriers of culture, time and space to become a core component of the human psyche's preference for food. Although momos are thought to have originated in Tibet, they are popular across the entire Indian subcontinent, especially in the Himalayan region and considered the national dis"
+          },
+          {
+            "title": "Momo (food)",
+            "section": "Variations",
+            "text": "Momos are traditionally steamed but can also be deep-fried or pan-fried and cooked in soup. They are usually served with chilli garlic sauce and pickled daikon in Tibet. In Nepal, popular dipping sauces include tomato-based chutneys or sesame or peanut or soybean-based sauces called achar. Sauces can be thick or thin in consistency depending on the eatery. \n\nMomos may be used in soups. Jhol momo ("
+          },
+          {
+            "title": "Nepalese cuisine",
+            "section": "Summary",
+            "text": "Momo is a Himalayan dumpling, filled with minced meat in a flour dough, given different shapes and then cooked by steaming. It is one of the most popular foods in Nepal and the regions of Sikkim, Darjeeling and Kalimpong in India where Nepali-speaking Indians have a presence. Momo were originally filled with buffalo meat but are now commonly filled with goat or chicken, as well as vegetarian prepa"
+          },
+          {
+            "title": "Acehnese cuisine",
+            "section": "Summary",
+            "text": "Acehnese cuisine is the cuisine of the Acehnese people of Aceh in Sumatra, Indonesia. This cuisine is popular and widely known in Indonesia. Arab, Persian, and Indian traders influenced food culture in Aceh although flavours have substantially changed their original forms. The spices combined in Acehnese cuisine are commonly found in Indian and Arab cuisine, such as ginger, pepper, coriander, cumi"
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "Q10",
+      "query_type": "multi-hop",
+      "query": "From which culinary traditions does Pakistani national cuisine draw its key ingredients and techniques?",
+      "rag": {
+        "answer": "Key ingredients of Pakistani national cuisine include:\n\n1. Wheat - Used in various dishes, especially in breads and pastries.\n2. Rice - Commonly used in soups, stews, and curries.\n3. Lentils - Often used in curries and stews.\n4. Chickpeas - Used in salads, dips, and sauces.\n5. Dates - Used in desserts and snacks.\n6. Sesame seeds - Used in many dishes, especially in curries and pastries.\n7. Eggplant - Used in curries and stews.\n8. Humped cattle - Harvested concurrently with sesame, which were domesticated in the Indus Valley Civilization.\n9. Black pepper - Used in many dishes, especially in curries and pickles.\n10. Mustard seeds - Used in some dishes, especially in curries and pickles.\n11. Cardamom - Used in many dishes, especially in curries and pickles.\n12. Turmeric - Used in many dishes, especially in curries and pickles.\n13. Dried fruits and nuts - Used in many dishes, especially in desserts and snacks.\n14. Honey - Used in many dishes, especially in sweets and desserts.\n15. Ghee (clarified butter) - Used in many dishes, especially in curries and pickles.\n\nRegional variations in Pakistani national cuisine include:\n\n1. Khyber Pakhtunkhwa cuisine - Known for its use of lamb and dhal.\n2. Punjab cuisine - Known for its use of yogurt, paneer, and masala.\n3. Sindh cuisine - Known for its use of chicken and mutton.\n4. Balochi cuisine - Known for its use of chickpeas and dates.\n5. Kashmir cuisine - Known for its use of almonds and raisins.\n6. Hyderabad cuisine - Known for its use of tandoori chicken and samosas.\n7. Karachi cuisine - Known for its use of spices like cumin, coriander, and turmeric.\n8. Lahore cuisine - Known for its use of mint, coriander, and saffron.\n9. Multan cuisine - Known for its use of pistachios and almonds.\n10. Rawalpindi cuisine - Known for its use of lentils and chickpeas.\n11. Islamabad cuisine - Known for its use of tomatoes and potatoes.\n12. Faisalabad cuisine - Known for its use of yogurt and paneer.\n13. Quetta cuisine -",
+        "contexts": [
+          {
+            "title": "Pakistani cuisine",
+            "section": "Summary",
+            "text": "Pakistani cuisine (Urdu: پاکستانی پکوان, romanized: pākistānī pakwān) is a blend of regional cooking styles and flavours from across the Indian subcontinent, Central and West Asia. It is a combination of Iranian, South Asian and Arab culinary traditions. The cuisine of Pakistan also maintains many Mughlai cuisine influences within its recipes and cooking techniques, particularly the use of dried f"
+          },
+          {
+            "title": "Pakistani cuisine",
+            "section": "Historical influences",
+            "text": "Pakistan's national cuisine directly inherits from Indo-Aryan, Turko-Persian, Iranic, and Arab, and it is heavily influenced by Muslim culinary practices. Evidence of controlled preparatory cuisine in the region can be traced back to as early as the Bronze Age with the Indus Valley Civilization. Around 3000 BCE, sesame, eggplant, and humped cattle were domesticated in the Indus Valley; spices like"
+          },
+          {
+            "title": "Pakistani cuisine",
+            "section": "Summary",
+            "text": "Pakistani cuisine, like the culinary traditions of most Muslim-majority nations, adheres to halal principles in accordance with Islamic dietary laws, which prohibit the consumption of pork and alcohol, among other restrictions. Additionally, halal regulations outline specific guidelines for meat consumption, including which animals are considered permissible (halal) and the proper methods of slaug"
+          },
+          {
+            "title": "Pakistani cuisine",
+            "section": "Regional cuisines",
+            "text": "Sindhi cuisine refers to the traditional culinary practices of the Sindhi people from the Sindh province of Pakistan. Like most Pakistani culinary traditions, it is predominantly meat-based, with chicken and mutton forming the cornerstone of most meals. Signature dishes of the Sindhi people include Sindhi biryani, karhi, daal pakwan, palo fish, and bhugal gosht. Sindhi cuisine is typically not spi"
+          },
+          {
+            "title": "Cuisine of Pakistan",
+            "section": "Summary",
+            "text": "Cookbook | Ingredients | Cuisines | South Asian cuisines\n\nPakistani cuisine is broadly very similar to the cuisine of North India as during Independence in 1947, there was an influx of Indian Muslims who bought many traditional Indian dishes with them, which were adopted by the locals to become national staples too. There are also strong influences from Persia, Afghanistan, the south-west coast of"
+          }
+        ]
+      },
+      "graphrag": {
+        "answer": "Key ingredients for Pakistani national cuisine include:\n\n1. **Sesame** - Used extensively in all forms of Pakistani cuisine, including pastries, curries, and desserts.\n2. **Eggplant** - A staple vegetable in Pakistani cuisine, often used in stews, curries, and salads.\n3. **Humped Cattle** - Domesticated in the Indus Valley Civilization and used in various dishes.\n4. **Turmeric** - Used in many Pakistani dishes, especially in curries and soups.\n5. **Black Pepper** - Essential in many Pakistani dishes, particularly in curries and sauces.\n6. **Mustard Seeds** - Often added to curries and other dishes to enhance flavor.\n7. **Ginger** - Used in many dishes, particularly in curries and sautéed dishes.\n8. **Cardamom** - A crucial spice in many Pakistani dishes, particularly in curries and desserts.\n9. **Mint** - Used in many Pakistani dishes, particularly in teas and desserts.\n10. **Cumin** - Used in many Pakistani dishes, particularly in curries and desserts.\n11. **Coriander** - Used in many Pakistani dishes, particularly in curries and desserts.\n12. **Lime** - Used in many Pakistani dishes, particularly in soups and desserts.\n13. **Tomatoes** - Used in many Pakistani dishes, particularly in curries and soups.\n14. **Garlic** - Used in many Pakistani dishes, particularly in curries and soups.\n15. **Onions** - Used in many Pakistani dishes, particularly in curries and soups.\n16. **Beetroot** - Used in some Pakistani dishes, particularly in curries and soups.\n17. **Carrots** - Used in some Pakistani dishes, particularly in curries and soups.\n18. **Broccoli** - Used in some Pakistani dishes, particularly in curries and soups.\n19. **Spinach** - Used in some Pakistani dishes, particularly in curries and soups.\n20. **Kale** - Used in some Pakistani dishes, particularly in curries and soups.\n\nRegional variations in Pakistani cuisine include:\n\n- **North Indian Cuisine**: Influences from Punjab, Sindh, and Baluchistan.\n- **South Indian Cuisine**: Influences from Tamil Nadu, Kerala, and Andhra Pradesh.\n- **West Indian Cuisine**: Influences from Trinidad and Tobago, Jamaica",
+        "contexts": [
+          {
+            "title": "Pakistani cuisine",
+            "section": "Summary",
+            "text": "Pakistani cuisine (Urdu: پاکستانی پکوان, romanized: pākistānī pakwān) is a blend of regional cooking styles and flavours from across the Indian subcontinent, Central and West Asia. It is a combination of Iranian, South Asian and Arab culinary traditions. The cuisine of Pakistan also maintains many Mughlai cuisine influences within its recipes and cooking techniques, particularly the use of dried f"
+          },
+          {
+            "title": "Pakistani cuisine",
+            "section": "Historical influences",
+            "text": "Pakistan's national cuisine directly inherits from Indo-Aryan, Turko-Persian, Iranic, and Arab, and it is heavily influenced by Muslim culinary practices. Evidence of controlled preparatory cuisine in the region can be traced back to as early as the Bronze Age with the Indus Valley Civilization. Around 3000 BCE, sesame, eggplant, and humped cattle were domesticated in the Indus Valley; spices like"
+          },
+          {
+            "title": "Cuisine of Pakistan",
+            "section": "Summary",
+            "text": "Cookbook | Ingredients | Cuisines | South Asian cuisines\n\nPakistani cuisine is broadly very similar to the cuisine of North India as during Independence in 1947, there was an influx of Indian Muslims who bought many traditional Indian dishes with them, which were adopted by the locals to become national staples too. There are also strong influences from Persia, Afghanistan, the south-west coast of"
+          },
+          {
+            "title": "Pakistani cuisine",
+            "section": "Historical influences",
+            "text": "The arrival of Islam through trade and conquests by various Arab, Turkic, Persian, and Afghan dynasties influenced the local cuisine of the region to a great degree. Due to its Muslim-majority population, Pakistan's cuisine sees a strict observance of Islamic dietary laws. Most prominently, forbiddance on the consumption of pork and alcohol by Islamic regulation has shifted the focus of Pakistani "
+          },
+          {
+            "title": "Pakistani cuisine",
+            "section": "Foreign influences",
+            "text": "In addition to the traditional food, fast food is also very popular across the country. Occasionally, people in Pakistan dine out at restaurants with foreign-influenced food, such as Western, Arab and Chinese dishes. \nOutside Pakistan, Pakistani cuisine is prevalent in countries where there are large Pakistani communities present.\nPakistani food makes use of fresh, hand-pounded masalas. Ghee is us"
+          }
+        ]
+      }
+    }
+  ]
+}

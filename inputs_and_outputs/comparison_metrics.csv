@@ -1,0 +1,21 @@
+query_id,query_type,system,unique_sources,entity_coverage,answer_words,unique_sections,multihop_score
+Q1,simple,Vanilla RAG,3,1.0,66,3,3
+Q1,simple,GraphRAG,4,1.0,139,3,4
+Q2,simple,Vanilla RAG,2,1.0,46,5,2
+Q2,simple,GraphRAG,4,1.0,54,4,2
+Q3,multi-entity,Vanilla RAG,4,1.0,58,3,4
+Q3,multi-entity,GraphRAG,4,1.0,55,3,4
+Q4,multi-entity,Vanilla RAG,4,1.0,374,3,4
+Q4,multi-entity,GraphRAG,2,1.0,352,4,2
+Q5,multi-hop,Vanilla RAG,4,1.0,186,3,3
+Q5,multi-hop,GraphRAG,4,1.0,154,4,4
+Q6,multi-hop,Vanilla RAG,4,0.5,292,3,4
+Q6,multi-hop,GraphRAG,4,1.0,139,4,4
+Q7,multi-hop,Vanilla RAG,4,1.0,133,4,4
+Q7,multi-hop,GraphRAG,4,1.0,385,4,2
+Q8,simple,Vanilla RAG,2,1.0,11,4,2
+Q8,simple,GraphRAG,5,0.5,67,5,1
+Q9,multi-entity,Vanilla RAG,3,1.0,60,4,2
+Q9,multi-entity,GraphRAG,4,1.0,37,3,2
+Q10,multi-hop,Vanilla RAG,2,1.0,345,3,2
+Q10,multi-hop,GraphRAG,2,1.0,317,3,2
